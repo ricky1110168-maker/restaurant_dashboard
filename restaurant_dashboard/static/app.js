@@ -1,0 +1,1 @@
+document.querySelectorAll('input[type="number"]').forEach(el=>el.addEventListener("change",()=>{let n=Number(el.value);el.value=Math.max(0,Math.min(99,Number.isFinite(n)?n:0));}));
